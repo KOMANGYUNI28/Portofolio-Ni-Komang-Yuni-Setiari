@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Ni Komang Yuni Setiari — Database & Web Developer, mahasiswa D3 Politeknik Negeri Lampung.">
+  <meta name="theme-color" content="#f3f4f1">
+  <title>Ni Komang Yuni Setiari — Portofolio</title>
+
+  <!-- Pasang tema sebelum halaman tampil, supaya tidak "berkedip" saat dimuat -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("portfolioThemeV4"); } catch (e) {}
+      if (!theme) theme = "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#tentang"></a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="#beranda" class="logo"><span>Ni Komang Yuni Setiari</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#proyek">Portofolio</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="print-button" id="printPortfolio" type="button" aria-label="Cetak atau simpan portofolio sebagai PDF">PDF</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 01. HERO ===== -->
+    <section class="hero" id="beranda">
+      <div class="hero-stage">
+        <img class="hero-background" src="assets/foto-yuni-portfolio-background.jpg" alt="" aria-hidden="true">
+        <img class="hero-focus" src="assets/foto-yuni-portfolio-background.jpg" alt="Ni Komang Yuni Setiari saat wisuda">
+
+        <p class="hero-word hero-word--fill" aria-hidden="true">PORTFOLIO</p>
+        <h1 class="hero-name">Ni Komang Yuni Setiari</h1>
+        <div class="hero-info">
+          <p class="hero-role">
+            <span class="sr-only"> Data Analyst</span>
+            <span aria-hidden="true"><span class="typed" id="typed"> </span><span class="caret"></span></span>
+          </p>
+          <ul class="hero-contact">
+            <li><a href="mailto:nkyunisetiari@gmail.com">nkyunisetiari@gmail.com</a></li>
+            <li><a href="https://wa.me/6282281885655" target="_blank" rel="noopener noreferrer"> (+62) 822-8188-5655</a></li>
+            <li>Lampung, Indonesia</li>
+          </ul>
+          <div class="hero-buttons">
+            <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====  TENTANG ===== -->
+    <section id="tentang" class="section reveal">
+      <div class="about-background" aria-hidden="true">
+        <img src="assets/foto-latar-about.jpg" alt="">
+      </div>
+      <h2 class="section-title"><span class="mono"></span> Tentang Saya</h2>
+      <div class="about-profile-grid">
+        <div class="about-text">
+          <p>
+            Saya merupakan lulusan D-III Manajemen Informatika. Saya memiliki pengalaman sebagai Data Analyst dalam tim pengembangan Aplikasi Point of Sales (POS) dan Aplikasi Kepegawaian, di mana saya bertugas mengolah dan menganalisis data, membantu merancang database dan dashboard laporan, serta melakukan testing dan validasi data.Saya juga berpengalaman sebagai Admin Stok di Nadia Roti, dengan tugas mengelola data stok, menginput data, mengarsip dokumen, dan berkoordinasi dengan tim. Selain itu, saya juga memiliki pengalaman sebagai QA Tester, sehingga terbiasa bekerja dengan teliti, detail, dan bertanggung jawab.Saya memiliki keterampilan dalam Microsoft Excel, Google Sheets, pengelolaan data, dan administrasi perkantoran. Saya adalah pribadi yang mandiri, pekerja keras, jujur, mudah beradaptasi, dan siap untuk terus belajar serta berkontribusi secara maksimal di perusahaan.
+          </p>
+          <p>
+            Saya juga pernah mendukung pengembangan aplikasi web, memperbaiki antarmuka,
+            mengembangkan dashboard, dan menyusun dokumentasi pengguna.
+          </p>
+        </div>
+        <figure class="about-portrait">
+          <img src="assets/foto-yuni-about.png" alt="Ni Komang Yuni Setiari di acara bersama peserta lain" width="1152" height="768" loading="lazy">
+          <figcaption class="about-portrait-caption mono">NI KOMANG YUNI SETIARI</figcaption>
+        </figure>
+      </div>
+      <article class="education-summary" id="pendidikan">
+        <div class="education-summary-heading">
+          <p class="education-eyebrow mono">RIWAYAT PENDIDIKAN</p>
+          <span class="education-level mono">DIPLOMA III</span>
+        </div>
+        <h3>D3 Manajemen</h3>
+        <p class="education-campus">Politeknik Negeri Lampung</p>
+        <div class="education-gpa">
+          <span>IPK</span>
+          <strong>3,42</strong>
+          <small>/ 4,00</small>
+        </div>
+        <p class="education-period">2023–2026</p>
+      </article>
+    </section>
+
+    <!-- ===== 03. KEAHLIAN ===== -->
+    <section id="keahlian" class="section reveal">
+      <h2 class="section-title"><span class="mono"></span> Keahlian</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon mono" aria-hidden="true">▤</span>
+          <h3>Data Analyst</h3>
+          <ul class="tags">
+            <li>Pengolahan Data</li><li>Pembersihan Data</li>
+            <li>Analisis Data</li><li>Penyusunan Dashboard</li>
+            <li>Perancangan Basis Data</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon mono" aria-hidden="true">&lt;/&gt;</span>
+          <h3>Web &amp; Database</h3>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
+            <li>MySQL</li><li>ERD</li><li>Normalisasi</li>
+            <li>Stored Procedure</li><li>View</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon mono" aria-hidden="true">✦</span>
+          <h3>Soft Skills</h3>
+          <ul class="tags">
+            <li>Komunikasi</li><li>Kerja Keras</li><li>Disiplin</li>
+            <li>Kerja Sama Tim</li><li>Negosiasi</li><li>Cepat Belajar</li>
+            <li>Bekerja di Bawah Tekanan</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04. ORGANISASI ===== -->
+    <section id="organisasi" class="section reveal">
+      <h2 class="section-title"><span class="mono"></span> Pengalaman Organisasi</h2>
+      <div class="organization-grid">
+        <a class="organization-card" href="organisasi/kmhdi.html" aria-label="Lihat dokumentasi KMHDI Bandar Lampung">
+          <div class="organization-cover" aria-hidden="true">
+            <img class="organization-cover-back" src="assets/organisasi/kmhdi/kmhdi-mengajar.jpg" alt="">
+            <img class="organization-cover-middle" src="assets/organisasi/kmhdi/mpab-xxv.jpg" alt="">
+            <img class="organization-cover-front" src="assets/organisasi/kmhdi/mpab-xxvi.jpg" alt="">
+            <span class="organization-photo-count mono">5 FILE</span>
+          </div>
+          <div class="organization-card-body">
+            <p class="organization-type mono">PIMPINAN CABANG · BANDAR LAMPUNG</p>
+            <h3>KMHDI Bandar Lampung</h3>
+            <p>MPAB XXV–XXVI dan pengabdian masyarakat.</p>
+            <span class="organization-card-link">Lihat dokumentasi <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="organization-card" href="organisasi/kmhipo.html" aria-label="Lihat dokumentasi KMHIPO Politeknik Lampung">
+          <div class="organization-cover" aria-hidden="true">
+            <img class="organization-cover-back" src="assets/organisasi/kmhipo/kmhipo-mengabdi-01.jpg" alt="">
+            <img class="organization-cover-middle" src="assets/organisasi/kmhipo/kmhipo-mengabdi-02.jpg" alt="">
+            <img class="organization-cover-front" src="assets/organisasi/kmhipo/kmhipo-mengabdi-kolase.jpg" alt="">
+            <span class="organization-photo-count mono">3 FOTO</span>
+          </div>
+          <div class="organization-card-body">
+            <p class="organization-type mono">KELUARGA MAHASISWA HINDU</p>
+            <h3>KMHIPO</h3>
+            <p>Keluarga Mahasiswa Hindu Politeknik Lampung.</p>
+            <span class="organization-card-link">Lihat dokumentasi <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="organization-card" href="organisasi/formaban.html" aria-label="Lihat dokumentasi FORMABAN">
+          <div class="organization-cover" aria-hidden="true">
+            <img class="organization-cover-back" src="assets/organisasi/formaban/formaban-berbagi-buka-bersama.webp" alt="">
+            <img class="organization-cover-middle" src="assets/organisasi/formaban/formaban-kegiatan.jpg" alt="">
+            <img class="organization-cover-front" src="assets/organisasi/formaban/seminar-formaban.jpg" alt="">
+            <span class="organization-photo-count mono">3 FOTO</span>
+          </div>
+          <div class="organization-card-body">
+            <p class="organization-type mono">FORUM MAHASISWA BEASISWA</p>
+            <h3>FORMABAN</h3>
+            <p>Forum Mahasiswa Beasiswa Anak Negeri.</p>
+            <span class="organization-card-link">Lihat dokumentasi <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 05. PROYEK ===== -->
+    <section id="proyek" class="section reveal">
+      <h2 class="section-title"><span class="mono"></span> Proyek</h2>
+
+      <div class="filter-bar" role="group" aria-label="Filter proyek">
+        <button class="filter-btn active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button class="filter-btn" type="button" data-filter="database" aria-pressed="false">Database</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="web">
+          <div class="project-thumb">
+            <img src="assets/proyek-peta-digital.png" alt="Halaman pembuka Peta Digital Politeknik Negeri Lampung" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-label mono"> Project PUM </p>
+            <h3>Peta Interaktif Politeknik Negeri Lampung</h3>
+            <p>
+              Pengembangan sistem informasi geografis (SIG) berbasis web untuk membantu pengguna
+              mengenali, menemukan, dan memperoleh informasi mengenai lokasi fasilitas serta gedung
+              di lingkungan Politeknik Negeri Lampung.
+            </p>
+            <p>
+              Proyek ini mengubah penyajian peta kampus konvensional menjadi peta digital interaktif
+              agar persebaran fasilitas kampus dapat dilihat dengan lebih informatif dan mudah diakses.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="database">
+          <div class="project-thumb project-thumb--contain">
+            <img src="assets/proyek-kepegawaian.png" alt="Logo Evoteks, PT Evolusi Teknologi Solusi" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-label mono"> Project Magang</p>
+            <h3>Sistem Informasi Kepegawaian PT Evolusi Teknologi Solusi</h3>
+            <p>
+              Pengembangan aplikasi Sistem Informasi Kepegawaian berbasis web sebagai proyek Tugas
+              Akhir untuk membantu perusahaan mengelola, menyimpan, dan memantau informasi
+              kepegawaian secara terstruktur dan terintegrasi.
+            </p>
+            <p>
+              Sistem mendukung administrasi SDM melalui pencatatan data karyawan, pemantauan status
+              kontrak kerja, pengelolaan informasi kepegawaian, serta administrasi pengunduran diri
+              (resignation).
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-thumb project-thumb--contain">
+            <img src="assets/proyek-pos.png" alt="Ikon aplikasi POS System" loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="project-label mono">Project Magang</p>
+            <h3>Aplikasi POS (Point of Sale)</h3>
+            <p>
+              Mengembangkan aplikasi Point of Sale (POS) berbasis web selama Praktik Kerja Lapangan
+              sebagai Web Developer di PT Evolusi Teknologi Solusi (Evoteks), menggunakan Node.js,
+              Express.js, dan PostgreSQL.
+            </p>
+            <p>
+              Aplikasi ini mendukung pengelolaan transaksi penjualan, data produk, dan pencatatan
+              operasional toko secara terintegrasi.
+            </p>
+            <ul class="tags small"><li>Node.js</li><li>Express.js</li><li>PostgreSQL</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 06. PENGALAMAN KERJA ===== -->
+    <section id="pengalaman" class="section reveal">
+      <h2 class="section-title"><span class="mono"></span> Pengalaman Kerja</h2>
+      <div class="experience-grid">
+        <article class="experience-card experience-card--work">
+          <span class="experience-marker mono" aria-hidden="true">01</span>
+          <div class="experience-content">
+            <div class="experience-heading">
+              <div>
+                <p class="experience-type mono">PENGALAMAN KERJA</p>
+                <h3>Nadia Roti Bakery</h3>
+                <p class="experience-role">Admin Stok Produksi</p>
+              </div>
+              <time class="experience-date">Agustus–Oktober 2026</time>
+            </div>
+            <ul class="experience-points">
+              <li>Mencatat arus stok bahan baku masuk dan barang jadi keluar setiap hari.</li>
+              <li>Melakukan pengecekan stok fisik (stok opname).</li>
+              <li>Mencatat stok produk masuk dan keluar ke dalam sistem.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-card experience-card--internship">
+          <span class="experience-marker mono" aria-hidden="true">02</span>
+          <div class="experience-content">
+            <div class="experience-heading">
+              <div>
+                <p class="experience-type mono">PENGALAMAN MAGANG</p>
+                <h3>PT Evolusi Teknologi Solusi</h3>
+                <p class="experience-role">Data Analyst &amp; Development Support</p>
+              </div>
+              <time class="experience-date">Februari–Mei 2026</time>
+            </div>
+            <ul class="experience-points">
+              <li>Mengumpulkan, membersihkan, dan menganalisis data transaksi penjualan pada aplikasi Point of Sales (POS) serta data karyawan pada aplikasi kepegawaian.</li>
+              <li>Mendukung perancangan struktur database sesuai kebutuhan sistem.</li>
+              <li>Membantu penyusunan dashboard.</li>
+            </ul>
+          </div>
+          <figure class="experience-media">
+            <img src="assets/dokumentasi-magang-yuni.jpeg" alt="Bersama tim magang di depan gedung PT Evolusi Teknologi Solusi" loading="lazy">
+            <figcaption class="experience-media-caption mono">DOKUMENTASI MAGANG · EVOTEKS</figcaption>
+          </figure>
+        </article>
+      </div>
+
+      <div class="documentation-gallery">
+        <div class="documentation-header">
+          <div>
+            <p class="documentation-eyebrow mono">DOKUMENTASI MAGANG</p>
+            <h3></h3>
+          </div>
+        </div>
+        <div class="documentation-folder-grid">
+          <a class="organization-card" href="organisasi/magang.html" aria-label="Lihat album dokumentasi magang PT Evolusi Teknologi Solusi">
+            <div class="organization-cover" aria-hidden="true">
+              <img class="organization-cover-back" src="assets/dokumentasi-magang.jpeg" alt="">
+              <img class="organization-cover-middle" src="assets/dokumentasi-magang-kolaborasi.jpeg" alt="">
+              <img class="organization-cover-front" src="assets/dokumentasi-magang-tim.jpeg" alt="">
+              <span class="organization-photo-count mono">5 FOTO</span>
+            </div>
+            <div class="organization-card-body">
+              <p class="organization-type mono">PT EVOLUSI TEKNOLOGI SOLUSI</p>
+              <h3>Dokumentasi </h3>
+              <p></p>
+              <span class="organization-card-link">Buka album <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="section contact-section reveal">
+    <div class="contact-box">
+      <h2 class="section-title"><span class="mono"></span> Mari Terhubung</h2>
+      <p class="contact-text">
+        Saya terbuka untuk peluang magang & bekerja.
+        Silakan hubungi saya melalui kontak di bawah
+      </p>
+      <div class="contact-links">
+        <a href="mailto:nkyunisetiari@gmail.com" class="contact-icon-link" aria-label="Kirim email ke Ni Komang Yuni Setiari" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+        </a>
+        <a href="https://wa.me/6282281885655" target="_blank" rel="noopener noreferrer" class="contact-icon-link" aria-label="Hubungi melalui WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L4 20l1.2-4A8.5 8.5 0 1 1 20.5 11.5Z"></path><path d="M9 8.5c.3-.6.7-.6 1-.2l1 1.3c.2.3.2.6 0 .9l-.5.6a6.1 6.1 0 0 0 2.4 2.4l.6-.5c.3-.2.6-.2.9 0l1.3 1c.4.3.4.7-.2 1-0.6.4-1.2.6-1.9.4-2.8-.7-5.2-3.1-5.9-5.9-.2-.7 0-1.3.4-1.9Z"></path></svg>
+        </a>
+        <a href="https://github.com/KOMANGYUNI28" target="_blank" rel="noopener noreferrer" class="contact-icon-link" aria-label="Lihat profil GitHub" title="GitHub">
+          <svg class="github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"></path></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ni-komang-yuni-setiari-54762839a/?locale=id-ID" target="_blank" rel="noopener noreferrer" class="contact-icon-link" aria-label="Lihat profil LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7h.01M12 17v-4a3 3 0 0 1 6 0v4M12 10v7"></path></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ni Komang Yuni Setiari D3 Manajemen Informatika-Data Analyst  </p>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
