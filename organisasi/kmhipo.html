@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dokumentasi kegiatan pengabdian masyarakat KMHIPO Politeknik Lampung.">
+  <meta name="theme-color" content="#f3f4f1">
+  <title>KMHIPO — Pengalaman Organisasi</title>
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("portfolioThemeV4"); } catch (e) {}
+      if (!theme) theme = "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-backdrop page-backdrop--kmhipo" data-asset-root="../assets/">
+  <a class="skip-link" href="#utama">Lewati ke konten</a>
+  <header class="navbar">
+    <a href="../index.html#beranda" class="logo">Porto<span>.Yuni</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="../index.html">Beranda</a>
+      <a href="../index.html#organisasi">Pengalaman Organisasi</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="print-button" id="printPortfolio" type="button" aria-label="Cetak atau simpan sebagai PDF">PDF</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main class="organization-page" id="utama">
+    <header class="organization-page-header">
+      <a class="organization-back-link" href="../index.html#organisasi">← Kembali ke pengalaman organisasi</a>
+      <p class="organization-page-eyebrow mono">KELUARGA MAHASISWA HINDU POLITEKNIK LAMPUNG</p>
+      <h1>KMHIPO</h1>
+      <p class="organization-page-description">
+        Keluarga Mahasiswa Hindu Politeknik Lampung (KMHIPO). Dokumentasi kegiatan
+        pengabdian masyarakat KMHIPO Mengabdi IV.
+      </p>
+    </header>
+
+    <section class="organization-event" aria-labelledby="kmhipo-mengabdi">
+      <header class="organization-event-header">
+        <h2 id="kmhipo-mengabdi">Pengabdian Masyarakat · KMHIPO Mengabdi IV</h2>
+        <p>Rangkaian kegiatan dan kebersamaan bersama masyarakat.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhipo/kmhipo-mengabdi-01.jpg" alt="Anggota KMHIPO berfoto bersama masyarakat di lingkungan pura" loading="lazy">
+          <figcaption>Kebersamaan anggota dan masyarakat dalam KMHIPO Mengabdi IV.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhipo/kmhipo-mengabdi-02.jpg" alt="Peserta kegiatan pengabdian masyarakat duduk bersama di balai" loading="lazy">
+          <figcaption>Kegiatan bersama masyarakat setempat.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhipo/kmhipo-mengabdi-kolase.jpg" alt="Kolase dokumentasi kegiatan KMHIPO Mengabdi IV" loading="lazy">
+          <figcaption>Kolase dokumentasi KMHIPO Mengabdi IV.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ni Komang Yuni Setiari · Dokumentasi pengalaman organisasi</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

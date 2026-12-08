@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dokumentasi kegiatan Forum Mahasiswa Beasiswa Anak Negeri (FORMABAN).">
+  <meta name="theme-color" content="#f3f4f1">
+  <title>FORMABAN — Pengalaman Organisasi</title>
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("portfolioThemeV4"); } catch (e) {}
+      if (!theme) theme = "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-backdrop page-backdrop--formaban" data-asset-root="../assets/">
+  <a class="skip-link" href="#utama">Lewati ke konten</a>
+  <header class="navbar">
+    <a href="../index.html#beranda" class="logo">Porto<span>.Yuni</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="../index.html">Beranda</a>
+      <a href="../index.html#organisasi">Pengalaman Organisasi</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="print-button" id="printPortfolio" type="button" aria-label="Cetak atau simpan sebagai PDF">PDF</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main class="organization-page" id="utama">
+    <header class="organization-page-header">
+      <a class="organization-back-link" href="../index.html#organisasi">← Kembali ke pengalaman organisasi</a>
+      <p class="organization-page-eyebrow mono">FORUM MAHASISWA BEASISWA ANAK NEGERI</p>
+      <h1>FORMABAN</h1>
+      <p class="organization-page-description">
+        Forum Mahasiswa Beasiswa Anak Negeri (FORMABAN). Dokumentasi kegiatan seminar,
+        berbagi, dan kebersamaan bersama anggota serta masyarakat.
+      </p>
+    </header>
+
+    <section class="organization-event" aria-labelledby="seminar-formaban">
+      <header class="organization-event-header">
+        <h2 id="seminar-formaban">Seminar Peluang Karir di Industri Digital</h2>
+        <p>Kegiatan seminar FORMABAN bersama mahasiswa.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/formaban/seminar-formaban.jpg" alt="Peserta Seminar FORMABAN tentang peluang karir di industri digital" loading="lazy">
+          <figcaption>Dokumentasi Seminar FORMABAN.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="organization-event" aria-labelledby="formaban-berbagi">
+      <header class="organization-event-header">
+        <h2 id="formaban-berbagi">FORMABAN Berbagi dan Buka Bersama</h2>
+        <p>Kegiatan berbagi dan kebersamaan FORMABAN.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/formaban/formaban-berbagi-buka-bersama.webp" alt="Anggota FORMABAN dan warga berfoto bersama dalam kegiatan berbagi dan buka bersama" loading="lazy">
+          <figcaption>FORMABAN Berbagi dan Buka Bersama 1446 Hijriah.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/formaban/formaban-kegiatan.jpg" alt="Anggota FORMABAN berfoto bersama dalam kegiatan organisasi" loading="lazy">
+          <figcaption>Kebersamaan anggota dalam kegiatan FORMABAN.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ni Komang Yuni Setiari · Dokumentasi pengalaman organisasi</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dokumentasi kegiatan PC KMHDI Bandar Lampung: MPAB dan pengabdian masyarakat.">
+  <meta name="theme-color" content="#f3f4f1">
+  <title>KMHDI Bandar Lampung — Pengalaman Organisasi</title>
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("portfolioThemeV4"); } catch (e) {}
+      if (!theme) theme = "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-backdrop page-backdrop--kmhdi" data-asset-root="../assets/">
+  <a class="skip-link" href="#utama">Lewati ke konten</a>
+  <header class="navbar">
+    <a href="../index.html#beranda" class="logo">Porto<span>.Yuni</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="../index.html">Beranda</a>
+      <a href="../index.html#organisasi">Pengalaman Organisasi</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="print-button" id="printPortfolio" type="button" aria-label="Cetak atau simpan sebagai PDF">PDF</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main class="organization-page" id="utama">
+    <header class="organization-page-header">
+      <a class="organization-back-link" href="../index.html#organisasi">← Kembali ke pengalaman organisasi</a>
+      <p class="organization-page-eyebrow mono">PIMPINAN CABANG · BANDAR LAMPUNG</p>
+      <h1>KMHDI Bandar Lampung</h1>
+      <p class="organization-page-description">
+        Pimpinan Cabang Kesatuan Mahasiswa Hindu Dharma Indonesia (PC KMHDI) Bandar Lampung
+        merupakan wadah pemersatu dan fasilitator bagi Kesatuan Mahasiswa Hindu dalam
+        melaksanakan serta mengemban tugas Dharma Agama dan Dharma Negara.
+      </p>
+    </header>
+
+    <section class="organization-event" aria-labelledby="mpab-xxvi">
+      <header class="organization-event-header">
+        <h2 id="mpab-xxvi">MPAB XXVI</h2>
+        <p>Dokumentasi kegiatan penerimaan anggota baru.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhdi/mpab-xxvi.jpg" alt="Peserta kegiatan MPAB XXVI PC KMHDI Bandar Lampung" loading="lazy">
+          <figcaption>Kebersamaan peserta MPAB XXVI.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="organization-event" aria-labelledby="mpab-xxv">
+      <header class="organization-event-header">
+        <h2 id="mpab-xxv">MPAB XXV</h2>
+        <p>Dokumentasi kegiatan kaderisasi KMHDI Bandar Lampung.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhdi/mpab-xxv.jpg" alt="Anggota KMHDI Bandar Lampung mengikuti kegiatan MPAB XXV" loading="lazy">
+          <figcaption>Kegiatan dan kebersamaan peserta MPAB XXV.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="organization-event" aria-labelledby="kmhdi-mengajar">
+      <header class="organization-event-header">
+        <h2 id="kmhdi-mengajar">Pengabdian Masyarakat · KMHDI Mengajar</h2>
+        <p>Kegiatan pengabdian masyarakat bersama PC KMHDI Bandar Lampung.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/organisasi/kmhdi/kmhdi-mengajar.jpg" alt="Anggota KMHDI berfoto bersama dalam kegiatan KMHDI Mengajar" loading="lazy">
+          <figcaption>Kebersamaan anggota dalam kegiatan KMHDI Mengajar.</figcaption>
+        </figure>
+      </div>
+      <div class="organization-raw-downloads" aria-label="Unduh dokumentasi foto RAW">
+        <a href="../assets/organisasi/kmhdi/IMG_5352.CR2" download>Unduh IMG_5352.CR2 (RAW)</a>
+        <a href="../assets/organisasi/kmhdi/IMG_5258.CR2" download>Unduh IMG_5258.CR2 (RAW)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ni Komang Yuni Setiari · Dokumentasi pengalaman organisasi</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

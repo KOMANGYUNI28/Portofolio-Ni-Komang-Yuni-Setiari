@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Album dokumentasi kegiatan magang di PT Evolusi Teknologi Solusi.">
+  <meta name="theme-color" content="#f3f4f1">
+  <title>Dokumentasi Magang — Portofolio</title>
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("portfolioThemeV4"); } catch (e) {}
+      if (!theme) theme = "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-backdrop page-backdrop--magang" data-asset-root="../assets/">
+  <a class="skip-link" href="#utama">Lewati ke konten</a>
+  <header class="navbar">
+    <a href="../index.html#beranda" class="logo">Porto<span>.Yuni</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+      <a href="../index.html">Beranda</a>
+      <a href="../index.html#pengalaman">Pengalaman Magang</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="print-button" id="printPortfolio" type="button" aria-label="Cetak atau simpan sebagai PDF">PDF</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">◐</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main class="organization-page" id="utama">
+    <header class="organization-page-header">
+      <a class="organization-back-link" href="../index.html#pengalaman">← Kembali ke pengalaman magang</a>
+      <p class="organization-page-eyebrow mono">PRAKTIK KERJA LAPANGAN · 2026</p>
+      <h1>Dokumentasi Kegiatan Magang</h1>
+      <p class="organization-page-description">
+        Dokumentasi kebersamaan, diskusi, dan kegiatan tim selama magang di
+        PT Evolusi Teknologi Solusi.
+      </p>
+    </header>
+
+    <section class="organization-event" aria-labelledby="magang-bersama">
+      <header class="organization-event-header">
+        <h2 id="magang-bersama">Kebersamaan Tim Magang</h2>
+        <p>Dokumentasi bersama rekan-rekan selama kegiatan magang.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/dokumentasi-magang-yuni.jpeg" alt="Tim magang berfoto bersama di depan kantor perusahaan" loading="lazy">
+          <figcaption>Foto bersama rekan-rekan tim magang.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/dokumentasi-magang-tim.jpeg" alt="Tim magang berfoto bersama di kantor PT Evolusi Teknologi Solusi" loading="lazy">
+          <figcaption>Kebersamaan tim di PT Evolusi Teknologi Solusi.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="organization-event" aria-labelledby="magang-diskusi">
+      <header class="organization-event-header">
+        <h2 id="magang-diskusi">Diskusi dan Kegiatan Tim</h2>
+        <p>Suasana koordinasi dan pengerjaan tugas bersama.</p>
+      </header>
+      <div class="organization-photo-grid">
+        <figure class="organization-photo">
+          <img src="../assets/dokumentasi-magang-kolaborasi.jpeg" alt="Tim magang berdiskusi dan bekerja bersama menggunakan laptop" loading="lazy">
+          <figcaption>Diskusi dan kerja tim selama kegiatan magang.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/dokumentasi-magang.jpeg" alt="Tim magang berdiskusi dan mengerjakan tugas bersama menggunakan laptop" loading="lazy">
+          <figcaption>Pengerjaan tugas bersama tim magang.</figcaption>
+        </figure>
+        <figure class="organization-photo">
+          <img src="../assets/dokumentasi-magang-rapat.jpeg" alt="Tim magang mengikuti pertemuan di ruang rapat" loading="lazy">
+          <figcaption>Diskusi dan pertemuan bersama tim.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ni Komang Yuni Setiari · Dokumentasi pengalaman magang</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
